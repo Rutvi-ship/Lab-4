@@ -1,0 +1,9 @@
+streamlit
+pypdf
+python-docx
+langchain==0.2.16
+langchain-community==0.2.16
+faiss-cpu==1.8.0.post1
+openai>=1.44.0
+tiktoken
+sentence-transformers==2.7.0
